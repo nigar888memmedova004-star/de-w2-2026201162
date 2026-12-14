@@ -1,0 +1,7 @@
+﻿keyfiyyət_ölçüsü,problem,say_və_nümunə,qərar
+Tamlıq,email sahəsində boş dəyərlər,83,Boş email saxlanıldı; məcburi olmayan əlaqə məlumatıdır.
+Unikallıq,təkrar customer_id (xam),20,Təkrar müştəri sətirləri saxlanılmadı.
+Düzgünlük,mənfi/N/A məbləğ və çevrilməyən tarix,yuxarıdakı cleaning_log.csv-də ayrıca sayılır,Etibarsız maliyyə və tarix dəyərləri çıxarıldı.
+Ardıcıllıq,şəhər və status yazılış fərqləri,Bakı/BAKU/baki; completed/Completed,Şəhər və status adları vahid formaya gətirildi.
+Vaxtında olma,2027-ci ilə düşən sifarişlər,yuxarıdakı cleaning_log.csv-də ayrıca sayılır,2026 dövründən sonrakı sifarişlər çıxarıldı.
+Dəqiqlik,məbləğ outlier-ləri,REPORT.md-də IQR ilə hesablanır,"Kəskin yüksək müsbət dəyərlər yoxlanıldı, avtomatik silinmədi."

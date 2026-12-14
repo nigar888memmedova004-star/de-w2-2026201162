@@ -1,0 +1,7 @@
+﻿addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+Müştəri dublikatları,2182,2162,20,customer_id unikal olmalıdır; təkrar sətrlər bir müştərini iki dəfə saydırardı.
+Sifariş dublikatları,61517,61162,355,order_id təkrarları eyni sifarişin gəlirə iki dəfə daxil olmasına səbəb olar.
+Rəqəm olmayan məbləğlər,61162,60988,174,N/A məbləği gəlir hesablamasına daxil edilə bilməz; sıfırla doldurulmadı.
+Mənfi və sıfır məbləğlər,60988,60688,300,Mənfi satış məbləği etibarsızdır; müsbət satış kimi qəbul edilmədi.
+Oxunmayan tarixlər,60688,60688,0,Tarix çevrilməzsə ay üzrə hesabat qurmaq mümkün deyil.
+Gələcək tarixli sifarişlər,60688,60580,108,Tapşırığın data dövrü 2026-dır; 2027 tarixi bu dövrə aid deyil.
